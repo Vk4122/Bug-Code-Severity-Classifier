@@ -1,3 +1,5 @@
+
+
 # 🐞 Bug Severity Classifier
 
 ## 📌 Project Overview
@@ -90,7 +92,11 @@ streamlit run dashboard.py
 
 ## 📊 Machine Learning Pipeline
 
-1. Data Collection from GitHub Issues
+1. Data Collection from GitHub Issues<img width="1917" height="892" alt="Prediction" src="https://github.com/user-attachments/assets/f17072d3-1485-472b-a5fb-270cbd576a32" />
+<img width="1911" height="919" alt="Chart" src="https://github.com/user-attachments/assets/3523804c-75dc-4f2b-adf1-7d2fdea25ab8" />
+<img width="1912" height="842" alt="Bug  Severity Classifier 2" src="https://github.com/user-attachments/assets/2b7a358e-4b06-4cbf-adb2-b97129e46192" />
+<img width="1917" height="927" alt="Bug severity Classifier 1" src="https://github.com/user-attachments/assets/a3e0dec4-fe17-492d-94af-daf1d83a1058" />
+
 2. Data Cleaning
 3. TF-IDF Feature Extraction
 4. Logistic Regression Model Training
