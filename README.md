@@ -1,9 +1,10 @@
-<img width="1917" height="927" alt="Bug severity Classifier 1" src="https://github.com/user-attachments/assets/a3e0dec4-fe17-492d-94af-daf1d83a1058" />
-<img width="1912" height="842" alt="Bug  Severity Classifier 2" src="https://github.com/user-attachments/assets/2b7a358e-4b06-4cbf-adb2-b97129e46192" />
-<img width="1911" height="919" alt="Chart" src="https://github.com/user-attachments/assets/3523804c-75dc-4f2b-adf1-7d2fdea25ab8" />
 
 
-<img width="1917" height="892" alt="Prediction" src="https://github.com/user-attachments/assets/f17072d3-1485-472b-a5fb-270cbd576a32" />
+
+https://github.com/user-attachments/assets/8e0e8b54-a35e-4b9f-852c-8f4259d4bad1
+
+
+
 
 
 # 🐞 Bug Severity Classifier
